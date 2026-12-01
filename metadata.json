@@ -1,0 +1,6 @@
+{
+  "name": "Study Planner",
+  "description": "A modern, responsive college study planner web application for managing tasks, subjects, deadlines, and priorities with browser Local Storage persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
